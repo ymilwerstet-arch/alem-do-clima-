@@ -1,0 +1,41 @@
+/* ==========================================================================
+   TEMAS — cada área do site troca apenas estas variáveis.
+   O atributo data-tema="..." na tag <html> escolhe o tema da página.
+   ========================================================================== */
+
+html[data-tema="educativo"] {
+  --tema-primaria: var(--edu-azul);
+  --tema-secundaria: var(--edu-verde);
+  --tema-escuro: var(--edu-azul-escuro);
+  --tema-claro: var(--edu-azul-claro);
+  --tema-claro-2: var(--edu-verde-claro);
+  --tema-destaque: var(--edu-destaque);
+}
+
+html[data-tema="emergencial"] {
+  --tema-primaria: var(--eme-vermelho);
+  --tema-secundaria: var(--eme-laranja);
+  --tema-escuro: var(--eme-vermelho-escuro);
+  --tema-claro: var(--eme-vermelho-claro);
+  --tema-claro-2: var(--eme-laranja-claro);
+  --tema-destaque: var(--eme-destaque);
+}
+
+/* Layout próprio da área emergencial: mais direto, texto maior, menos adorno */
+html[data-tema="emergencial"] body {
+  font-size: 1.125rem;
+}
+html[data-tema="emergencial"] .heroi {
+  background: var(--eme-vermelho-escuro);
+}
+html[data-tema="emergencial"] .cartao {
+  border-left: 6px solid var(--tema-primaria);
+}
+
+/* Layout próprio da área educativa: mais "científico", com grade de dados */
+html[data-tema="educativo"] .heroi {
+  background: var(--edu-azul-escuro);
+}
+html[data-tema="educativo"] .cartao {
+  border-top: 5px solid var(--tema-primaria);
+}
