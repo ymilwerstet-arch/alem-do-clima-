@@ -1,0 +1,125 @@
+{
+"consulta": "2026-12-06",
+"fontes": [
+{
+"id": "S01",
+"instituicao": "NOAA / Climate Prediction Center (EUA)",
+"titulo": "ENSO Diagnostic Discussion (El Niño/Southern Oscillation)",
+"url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+"publicacao": "2026-11-12",
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": "2026-12-10",
+"estado": "verificar",
+"nota": "Texto de 12/11/2026 conferido em trechos recuperados por busca; a cópia aberta na consulta era a edição de 08/10/2026. A página é substituída a cada edição mensal (próxima prevista para 10/12/2026): reconferir antes de publicar."
+},
+{
+"id": "S02",
+"instituicao": "INMET (Instituto Nacional de Meteorologia)",
+"titulo": "El Niño deve perder força a partir do início de 2027 e chegar ao fim no outono",
+"url": "https://portal.inmet.gov.br/noticias/el-niño-deve-atingir-sua-intensidade-máxima-no-trimestre-novembro-dezembro-janeiro-e-deve-persistir-até-o-outono-de-2027",
+"publicacao": "2026-11-13",
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": "2026-12-10",
+"estado": "revisado",
+"nota": "Página aberta integralmente; última modificação em 03/12/2026. Gráficos usam dados NOAA/CPC de outubro de 2026."
+},
+{
+"id": "S03",
+"instituicao": "Ministério da Saúde (SVSA/DEDT/CGARB)",
+"titulo": "Nota Informativa nº 10/2026 — alerta de aumento de arboviroses em 2026/2027 devido ao El Niño",
+"url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-10-2026-cgarb-dedt-svsa-ms.pdf/@@download/file",
+"publicacao": "2026-07-05",
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": null,
+"estado": "revisado",
+"nota": "Documento aberto na íntegra. Dados epidemiológicos até a semana 24 de 2026; modelagem sujeita a revisão pelo ministério. Revisão humana de saúde ainda necessária."
+},
+{
+"id": "S04",
+"instituicao": "NOAA / PMEL",
+"titulo": "El Niño and La Niña (texto de divulgação científica)",
+"url": "https://pmel.noaa.gov/gtmba/files/PDF/pubs/ElNinoLaNina.pdf",
+"publicacao": null,
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": null,
+"estado": "verificar",
+"nota": "Conferido apenas em trechos recuperados por busca (origem do nome, eventos de 1982–83 e 1997–98, La Niña oposta ao El Niño). Abrir o PDF completo e registrar data antes de publicar."
+},
+{
+"id": "S05",
+"instituicao": "NOAA Climate.gov",
+"titulo": "Comentário em blog sobre El Niño costeiro e o trabalho de Bjerknes (1969)",
+"url": "https://content-drupal.climate.gov/comment/1995",
+"publicacao": null,
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": null,
+"estado": "verificar",
+"nota": "Fonte fraca (comentário de blog). Usada só para a ligação oceano–atmosfera atribuída a Bjerknes em 1969; substituir por artigo oficial antes de publicar."
+},
+{
+"id": "S06",
+"instituicao": "AMS / NOAA CPC (resumo de apresentação)",
+"titulo": "An Update on the Evolution of the 2026-27 El Niño",
+"url": "https://ams.confex.com/ams/107ANNUAL/meetingapp.cgi/Paper/491634",
+"publicacao": null,
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": null,
+"estado": "verificar",
+"nota": "Resumo de congresso: indica La Niña no início de 2026, Vigilância de El Niño em março e Aviso em junho. Confirmar em boletins CPC dessas datas."
+},
+{
+"id": "S07",
+"instituicao": "Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina (via Notícias SC)",
+"titulo": "El Niño se intensifica nos próximos meses e Defesa Civil mantém monitoramento em Santa Catarina",
+"url": "https://noticias.sc.gov.br/el-nino-se-intensifica-nos-proximos-meses-e-defesa-civil-mantem-monitoramento-em-santa-catarina/",
+"publicacao": "2026-08-13",
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": null,
+"estado": "revisado",
+"nota": "Página aberta integralmente (modificada em 20/08/2026). Fonte dos impactos possíveis em SC, das orientações de autoproteção e do canal de alerta por SMS (CEP para 40199). Texto de agosto: conferir atualizações da Defesa Civil de SC e revisão humana antes de publicar."
+},
+{
+"id": "S08",
+"instituicao": "Ministério da Saúde",
+"titulo": "Ondas de calor (Saúde de A a Z)",
+"url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/o/ondas-de-calor",
+"publicacao": null,
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": null,
+"estado": "revisado",
+"nota": "Página aberta integralmente; sem data de publicação visível. Orientações gerais para dias de calor intenso; não é previsão nem associa o calor a uma região específica."
+},
+{
+"id": "S09",
+"instituicao": "Ministério da Saúde",
+"titulo": "Secas (Saúde de A a Z)",
+"url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/secas",
+"publicacao": null,
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": null,
+"estado": "verificar",
+"nota": "Conferido só em trecho recuperado por busca (definição de seca e risco de piora da qualidade da água). Abrir a página inteira e registrar data antes de publicar."
+},
+{
+"id": "S10",
+"instituicao": "Ministério da Saúde",
+"titulo": "Orientações à população em situação de enchentes (PDF)",
+"url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/enchentes/publicacoes/orientacoes-a-populacao-em-situacao-de-enchentes.pdf",
+"publicacao": null,
+"consulta": "2026-12-06",
+"revisao": "2026-12-06",
+"validade": null,
+"estado": "verificar",
+"nota": "Conferido só em trechos recuperados por busca (tratar a água fervendo ou com hipoclorito; botas e luvas após chuvas fortes). Abrir o PDF inteiro e registrar data antes de publicar."
+}
+]
+}
