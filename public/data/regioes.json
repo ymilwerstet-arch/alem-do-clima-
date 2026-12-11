@@ -1,0 +1,419 @@
+{
+"revisao": "2026-12-06",
+"validoAte": "2026-12-10",
+"aviso": [
+"Mapa educativo: mostra tendências e cuidados gerais, não é previsão para o seu local nem alerta em tempo real.",
+"Os efeitos do El Niño variam com a estação do ano, a intensidade do fenômeno e o local; mudam ao longo dos meses.",
+"Tendência é o que costuma acontecer em episódios de El Niño; previsão oficial é a que o INMET e a Defesa Civil publicam para os próximos dias e meses."
+],
+"previsaoOficial": [
+{
+"rotulo": "Avisos meteorológicos (INMET)",
+"url": "https://avisos.inmet.gov.br"
+},
+{
+"rotulo": "Previsão climática (INMET)",
+"url": "https://clima.inmet.gov.br/progp/0"
+}
+],
+"regioes": [
+{
+"id": "norte",
+"nome": "Norte",
+"resumo": "Em episódios de El Niño, parte da região pode ter menos chuva.",
+"tendencia": "Possível redução das chuvas em algumas áreas, com preocupação de estiagem; efeito desigual.",
+"impactos": [
+{
+"icone": "i-drop",
+"titulo": "Menos chuva em algumas áreas",
+"texto": "O El Niño pode favorecer a redução das chuvas e aumentar a preocupação com estiagem (seca).",
+"fontes": [
+"S02"
+]
+},
+{
+"icone": "i-compass",
+"titulo": "Efeito desigual",
+"texto": "Depende também da temperatura do Atlântico tropical: nem toda a região tem o mesmo cenário.",
+"fontes": [
+"S02"
+]
+},
+{
+"icone": "i-bug",
+"titulo": "Dengue: cerca de +10%",
+"texto": "Estimativa do modelo InfoDengue para um El Niño superforte, comparada a um segundo semestre sem El Niño; não é previsão para um município.",
+"fontes": [
+"S03"
+]
+}
+],
+"cuidados": [
+{
+"icone": "i-drop",
+"titulo": "Cuide da água de beber",
+"texto": "Na seca, a qualidade da água pode piorar. Trate a água antes de beber: filtre e ferva, ou use hipoclorito de sódio, conforme orientação oficial.",
+"fontes": [
+"S09",
+"S10"
+]
+},
+{
+"icone": "i-bug",
+"titulo": "Evite água parada",
+"texto": "Elimine locais onde a água parada vira criadouro do mosquito da dengue, em casa e no entorno.",
+"fontes": [
+"S03"
+]
+},
+{
+"icone": "i-shield",
+"titulo": "Siga os avisos oficiais",
+"texto": "Acompanhe os avisos da Defesa Civil e da secretaria de saúde do seu município.",
+"fontes": [
+"S02",
+"S03"
+]
+}
+],
+"links": [
+{
+"rotulo": "INMET: previsão climática (precipitação)",
+"url": "https://clima.inmet.gov.br/progp/0"
+},
+{
+"rotulo": "Ministério da Saúde: secas",
+"url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/secas"
+}
+]
+},
+{
+"id": "nordeste",
+"nome": "Nordeste",
+"resumo": "Parte da região pode ter menos chuva em anos de El Niño.",
+"tendencia": "Possível redução das chuvas em algumas áreas, com preocupação de estiagem; efeito desigual.",
+"impactos": [
+{
+"icone": "i-drop",
+"titulo": "Menos chuva em algumas áreas",
+"texto": "O El Niño pode favorecer a redução das chuvas e aumentar a preocupação com estiagem (seca).",
+"fontes": [
+"S02"
+]
+},
+{
+"icone": "i-compass",
+"titulo": "Efeito desigual",
+"texto": "Depende também da temperatura do Atlântico tropical: nem toda a região tem o mesmo cenário.",
+"fontes": [
+"S02"
+]
+},
+{
+"icone": "i-bug",
+"titulo": "Dengue: sem aumento adicional estimado",
+"texto": "O modelo não estimou efeito agravante do El Niño nesta região. Estimativa do modelo InfoDengue para um El Niño superforte, comparada a um segundo semestre sem El Niño; não é previsão para um município.",
+"fontes": [
+"S03"
+]
+}
+],
+"cuidados": [
+{
+"icone": "i-drop",
+"titulo": "Cuide da água de beber",
+"texto": "Na seca, a qualidade da água pode piorar. Trate a água antes de beber: filtre e ferva, ou use hipoclorito de sódio, conforme orientação oficial.",
+"fontes": [
+"S09",
+"S10"
+]
+},
+{
+"icone": "i-bug",
+"titulo": "Evite água parada",
+"texto": "Dengue continua possível: elimine locais com água parada, em casa e no entorno.",
+"fontes": [
+"S03"
+]
+},
+{
+"icone": "i-shield",
+"titulo": "Siga os avisos oficiais",
+"texto": "Acompanhe os avisos da Defesa Civil e da secretaria de saúde do seu município.",
+"fontes": [
+"S02",
+"S03"
+]
+}
+],
+"links": [
+{
+"rotulo": "INMET: previsão climática (precipitação)",
+"url": "https://clima.inmet.gov.br/progp/0"
+},
+{
+"rotulo": "Ministério da Saúde: secas",
+"url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/secas"
+}
+]
+},
+{
+"id": "centro-oeste",
+"nome": "Centro-Oeste",
+"resumo": "Aqui o efeito do El Niño varia muito de um episódio para outro.",
+"tendencia": "Efeito variável: muda onde e quanto chove e a temperatura de um episódio para outro.",
+"impactos": [
+{
+"icone": "i-compass",
+"titulo": "Efeito muito variável",
+"texto": "Os efeitos na chuva e na temperatura podem mudar bastante entre episódios, em intensidade e em onde acontecem.",
+"fontes": [
+"S02"
+]
+},
+{
+"icone": "i-bug",
+"titulo": "Dengue: sem aumento adicional estimado",
+"texto": "O modelo não estimou efeito agravante do El Niño nesta região. Estimativa do modelo InfoDengue para um El Niño superforte, comparada a um segundo semestre sem El Niño; não é previsão para um município.",
+"fontes": [
+"S03"
+]
+}
+],
+"cuidados": [
+{
+"icone": "i-sun",
+"titulo": "Em dias de calor intenso",
+"texto": "Beba água mesmo sem sede, planeje atividades ao ar livre para horas mais frescas e redobre a atenção com crianças, idosos e gestantes.",
+"fontes": [
+"S08"
+]
+},
+{
+"icone": "i-bug",
+"titulo": "Evite água parada",
+"texto": "Elimine locais com água parada, em casa e no entorno.",
+"fontes": [
+"S03"
+]
+},
+{
+"icone": "i-shield",
+"titulo": "Siga os avisos oficiais",
+"texto": "Acompanhe os boletins e avisos meteorológicos oficiais; o cenário muda de um período para outro.",
+"fontes": [
+"S02"
+]
+}
+],
+"links": [
+{
+"rotulo": "INMET: avisos meteorológicos",
+"url": "https://avisos.inmet.gov.br"
+},
+{
+"rotulo": "Ministério da Saúde: ondas de calor",
+"url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/o/ondas-de-calor"
+}
+]
+},
+{
+"id": "sudeste",
+"nome": "Sudeste",
+"resumo": "O efeito do El Niño na chuva e no calor varia entre episódios; a dengue merece atenção.",
+"tendencia": "Efeito variável na chuva e na temperatura; modelo de saúde estima mais casos de dengue.",
+"impactos": [
+{
+"icone": "i-compass",
+"titulo": "Efeito muito variável",
+"texto": "Os efeitos na chuva e na temperatura podem mudar bastante entre episódios, em intensidade e em onde acontecem.",
+"fontes": [
+"S02"
+]
+},
+{
+"icone": "i-bug",
+"titulo": "Dengue: até o dobro de casos",
+"texto": "Estimativa do modelo InfoDengue para um El Niño superforte, comparada a um segundo semestre sem El Niño; não é previsão para um município.",
+"fontes": [
+"S03"
+]
+}
+],
+"cuidados": [
+{
+"icone": "i-bug",
+"titulo": "Evite água parada",
+"texto": "Elimine locais com água parada, em casa e no entorno, e conheça os sinais de alarme da dengue.",
+"fontes": [
+"S03"
+]
+},
+{
+"icone": "i-sun",
+"titulo": "Em dias de calor intenso",
+"texto": "Beba água mesmo sem sede, planeje atividades ao ar livre para horas mais frescas e redobre a atenção com crianças, idosos e gestantes.",
+"fontes": [
+"S08"
+]
+},
+{
+"icone": "i-shield",
+"titulo": "Siga os avisos oficiais",
+"texto": "Acompanhe os boletins e avisos meteorológicos oficiais e as orientações da secretaria de saúde do município.",
+"fontes": [
+"S02",
+"S03"
+]
+}
+],
+"links": [
+{
+"rotulo": "INMET: avisos meteorológicos",
+"url": "https://avisos.inmet.gov.br"
+},
+{
+"rotulo": "Ministério da Saúde: ondas de calor",
+"url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/o/ondas-de-calor"
+}
+]
+},
+{
+"id": "sul",
+"nome": "Sul",
+"resumo": "É a região em que o El Niño mais tende a trazer mais chuva.",
+"tendencia": "Chuva acima da média, sobretudo na primavera e no verão, e mais chance de episódios de chuva intensa.",
+"impactos": [
+{
+"icone": "i-rain",
+"titulo": "Mais chuva",
+"texto": "O El Niño tende a favorecer chuva acima da média, principalmente na primavera e no verão.",
+"fontes": [
+"S02"
+]
+},
+{
+"icone": "i-wind",
+"titulo": "Episódios de chuva intensa",
+"texto": "Contribui para condições associadas a chuva intensa. Isso não significa que todo lugar será atingido.",
+"fontes": [
+"S02"
+]
+},
+{
+"icone": "i-bug",
+"titulo": "Dengue: cerca de +20%",
+"texto": "Estimativa do modelo InfoDengue para um El Niño superforte, comparada a um segundo semestre sem El Niño; não é previsão para um município.",
+"fontes": [
+"S03"
+]
+}
+],
+"cuidados": [
+{
+"icone": "i-shield",
+"titulo": "Acompanhe os avisos oficiais",
+"texto": "Veja previsões e avisos da Defesa Civil todos os dias, principalmente quando houver previsão de chuva intensa, temporal, vento forte ou granizo.",
+"fontes": [
+"S07"
+]
+},
+{
+"icone": "i-rain",
+"titulo": "Não atravesse áreas alagadas",
+"texto": "Nem a pé nem de carro: a força da água pode arrastar pessoas e veículos.",
+"fontes": [
+"S07"
+]
+},
+{
+"icone": "i-pin",
+"titulo": "Fique atento nas encostas",
+"texto": "Rachaduras, árvores ou postes inclinados e terra se mexendo são sinais de risco. Ao perceber, saia do local e ligue 199.",
+"fontes": [
+"S07"
+]
+}
+],
+"links": [
+{
+"rotulo": "INMET: avisos meteorológicos",
+"url": "https://avisos.inmet.gov.br"
+},
+{
+"rotulo": "Ministério da Saúde: enchentes",
+"url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/enchentes"
+}
+]
+},
+{
+"id": "sc",
+"nome": "Santa Catarina",
+"regiao": "sul",
+"resumo": "Destaque do projeto: no estado, o El Niño costuma aumentar a chuva, sobretudo na primavera.",
+"tendencia": "Mais chuva, sobretudo na primavera; a Defesa Civil de SC acompanha o fenômeno de perto.",
+"impactos": [
+{
+"icone": "i-rain",
+"titulo": "Mais chuva, sobretudo na primavera",
+"texto": "Em SC, episódios de El Niño estão historicamente ligados a mais chuva, principalmente na primavera, e a temperaturas acima da média em certos períodos.",
+"fontes": [
+"S07"
+]
+},
+{
+"icone": "i-wind",
+"titulo": "O que pode acontecer",
+"texto": "Possibilidade de temporais, chuvas intensas, enxurradas, alagamentos, inundações e deslizamentos.",
+"fontes": [
+"S07"
+]
+},
+{
+"icone": "i-compass",
+"titulo": "Não é igual em todo o estado",
+"texto": "Um El Niño forte não garante chuva intensa em todo o estado: depende também de sistemas de tempo específicos.",
+"fontes": [
+"S07"
+]
+}
+],
+"cuidados": [
+{
+"icone": "i-wind",
+"titulo": "Durante temporais",
+"texto": "Procure abrigo seguro; afaste-se de árvores, postes, placas e estruturas metálicas; fique longe de janelas e portas de vidro; desligue aparelhos da tomada, se for seguro.",
+"fontes": [
+"S07"
+]
+},
+{
+"icone": "i-rain",
+"titulo": "Chuva forte e persistente",
+"texto": "Evite ruas, pontes e pontilhões cobertos pela água. Observe rachaduras, muros estufados e árvores inclinadas; ao ver sinais de deslizamento, saia e ligue 199.",
+"fontes": [
+"S07"
+]
+},
+{
+"icone": "i-phone",
+"titulo": "Receba alertas",
+"texto": "A Defesa Civil de SC envia alertas gratuitos por SMS: mande o CEP da área de interesse para 40199. O sistema Defesa Civil Alerta (Cell Broadcast) avisa celulares compatíveis em áreas de risco, sem cadastro.",
+"fontes": [
+"S07"
+]
+}
+],
+"links": [
+{
+"rotulo": "Defesa Civil de SC: página do El Niño",
+"url": "https://www.defesacivil.sc.gov.br/fenomeno-climatico/"
+},
+{
+"rotulo": "INMET: avisos meteorológicos",
+"url": "https://avisos.inmet.gov.br"
+}
+]
+}
+]
+}
